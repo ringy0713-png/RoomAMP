@@ -1,0 +1,19 @@
+# Build output
+/build*/
+/out/
+/.vs/
+/.vscode/
+CMakeUserPresets.json
+*.user
+
+# Models, IRs and backing tracks are not tracked (licenses differ per file)
+/assets/models/*
+/assets/irs/*
+/assets/backing/*
+!/assets/models/README.md
+!/assets/irs/README.md
+!/assets/backing/README.md
+
+# Rendered audio
+*.wav
+!/tests/data/*.wav
